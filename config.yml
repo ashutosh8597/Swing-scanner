@@ -1,0 +1,11 @@
+# config.yaml
+min_market_cap_crore: 5000       # filter in crores (e.g. 5000 == 5000 crore)
+min_avg_volume: 20000            # shares average (30d)
+adx_min: 20
+roc_min_pct: 5.0
+vol_spike_mult: 1.5
+atr_pct_max: 6.0
+rr_min: 1.0
+top_n: 10
+lookback_years_history: 2
+price_history_years: 5
